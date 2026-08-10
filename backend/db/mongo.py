@@ -1,8 +1,8 @@
 from pymongo import MongoClient
 from gridfs import GridFS
 import os
-
-URI = "mongodb+srv://myadmin1:mongo4486@netguard.arzof6b.mongodb.net/?appName=netguard"
+#put your Mongo URI
+URI = "*******"
 MONGO_URI = os.getenv("MONGO_URI", URI)
 client = MongoClient(MONGO_URI)
 secure_net_db = client["SecureNetLite"]
